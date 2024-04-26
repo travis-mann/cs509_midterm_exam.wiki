@@ -6,7 +6,7 @@
 Reference to AccountRepository Table
 
 ```csharp
-public virtual Microsoft.EntityFrameworkCore.DbSet<Atm.Data.AccountRepository>? Account { get; set; }
+public virtual Microsoft.EntityFrameworkCore.DbSet<Atm.Data.AccountRepository> Account { get; set; }
 ```
 
 #### Property Value
