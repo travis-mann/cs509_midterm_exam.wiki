@@ -6,7 +6,7 @@
 Gather and validate user input
 
 ```csharp
-string GetInput(System.Func<string,bool> isValid, string fieldName, string? errorMessage=null);
+string GetInput(System.Func<string,bool> isValid, string fieldName, string errorMessage="ERROR: Invalid value, Try again: ");
 ```
 #### Parameters
 
